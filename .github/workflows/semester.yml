@@ -1,0 +1,38 @@
+# Keeps the semester in README.md current: one more on every 1 February and 1 July.
+# The number is worked out from the start date (scripts/semester.ts), so a skipped run is fixed by
+# the next one, and you can run it by hand from the Actions tab. It runs monthly, committing only
+# when the number changed, and re-enables itself each time: GitHub turns off a schedule after 60
+# days without activity in the repo.
+name: Semester
+
+on:
+  schedule:
+    - cron: '0 6 1 * *'     # 06:00 UTC on the 1st of every month
+    - cron: '0 6 8 2,7 *'   # and a week after the change, in case GitHub skipped the 1st
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write   # to re-enable this workflow
+
+jobs:
+  semester:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: node scripts/semester.ts README.md
+      - name: Commit when it changed
+        run: |
+          git diff --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -am 'Semester: one more'
+          git push
+      - name: Keep the schedule enabled
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X PUT "repos/$GITHUB_REPOSITORY/actions/workflows/semester.yml/enable"
