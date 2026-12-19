@@ -3,11 +3,11 @@
   <desc id="d">Software Development student at ELTE Faculty of Informatics. Backend and systems. Open to internships.</desc>
   <defs>
     <pattern id="px" width="4" height="4" patternUnits="userSpaceOnUse">
-      <rect width="3" height="3" fill="#a855f7" opacity="0.05"/>
+      <rect width="3" height="3" fill="#cba6f7" opacity="0.04"/>
     </pattern>
     <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#c084fc"/>
-      <stop offset="1" stop-color="#8b5cf6"/>
+      <stop offset="0" stop-color="#cba6f7"/>
+      <stop offset="1" stop-color="#b4befe"/>
     </linearGradient>
     <filter id="soft" x="-10%" y="-30%" width="120%" height="160%">
       <feGaussianBlur stdDeviation="6" result="b"/>
@@ -17,9 +17,9 @@
   <style>
     text { font-family: ui-monospace, SFMono-Regular, "JetBrains Mono", Menlo, Consolas, "Liberation Mono", monospace; }
     .name { font-size: 54px; font-weight: 700; fill: url(#glow); }
-    .role { font-size: 20px; fill: #d8b4fe; }
-    .tags { font-size: 16px; fill: #a78bfa; letter-spacing: 1px; }
-    .prompt { font-size: 16px; fill: #6b5a85; }
+    .role { font-size: 20px; fill: #cdd6f4; }
+    .tags { font-size: 16px; fill: #cba6f7; letter-spacing: 1px; }
+    .prompt { font-size: 16px; fill: #6c7086; }
     .in { opacity: 0; animation: in 0.8s ease-out forwards; }
     .d1 { animation-delay: 0.2s; } .d2 { animation-delay: 0.6s; } .d3 { animation-delay: 1s; }
     .cursor { animation: blink 1.1s steps(1) infinite; }
@@ -27,13 +27,13 @@
     @keyframes blink { 50% { opacity: 0; } }
     @media (prefers-reduced-motion: reduce) { .in { animation: none; opacity: 1; } .cursor { animation: none; } }
   </style>
-  <rect width="1000" height="220" rx="14" fill="#0b0710"/>
+  <rect width="1000" height="220" rx="14" fill="#1e1e2e"/>
   <rect width="1000" height="220" rx="14" fill="url(#px)"/>
-  <rect x="0.5" y="0.5" width="999" height="219" rx="14" fill="none" stroke="#3b2a55"/>
+  <rect x="0.5" y="0.5" width="999" height="219" rx="14" fill="none" stroke="#45475a"/>
   <text x="48" y="56" class="prompt in">~ $ whoami</text>
   <g class="in d1">
     <text x="46" y="118" class="name" filter="url(#soft)">Gergely Szűcs</text>
-    <rect x="476" y="76" width="26" height="46" fill="#c084fc" class="cursor"/>
+    <rect x="476" y="76" width="26" height="46" fill="#cba6f7" class="cursor"/>
   </g>
   <text x="48" y="156" class="role in d2">Software Development student · ELTE Faculty of Informatics</text>
   <text x="48" y="190" class="tags in d3">BACKEND · SYSTEMS · NIXOS · LINUX · BUDAPEST</text>
