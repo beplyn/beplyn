@@ -48,7 +48,6 @@ My code lives on my self-hosted [Forgejo](https://git.beplyn.dev/beplyn), so the
 | | |
 |---|---|
 | [**nixtape**](https://git.beplyn.dev/beplyn/nixtape) | My daily-driven **NixOS** configuration: desktop, laptop and homelab, reproducible from one repo. Nix, QML, Go templates. |
-| [**.profile**](https://git.beplyn.dev/beplyn/.profile) | Animated SVG stat cards for profile READMEs, which I extended to read a **Forgejo** instance's API and run on Forgejo Actions. TypeScript. |
 | 🚧 **Coming in 2027** | A new project, starting after my winter finals. |
 
 <p align="center"><sub>Reach me at <a href="mailto:me@beplyn.dev">me@beplyn.dev</a></sub></p>
