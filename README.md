@@ -4,7 +4,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Open_to-Backend_%26_Systems_internships-cba6f7?style=for-the-badge&labelColor=313244" alt="Open to backend and systems internships">
-  <img src="https://img.shields.io/badge/Available-Summer_2027_→_Summer_2028-b4befe?style=for-the-badge&labelColor=313244" alt="Available from summer 2027 to summer 2028">
+  <img src="https://img.shields.io/badge/Available-Any_time-b4befe?style=for-the-badge&labelColor=313244" alt="Available any time">
 </p>
 <p align="center">
   <a href="mailto:me@beplyn.dev"><img src="https://img.shields.io/badge/me@beplyn.dev-313244?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2NiYTZmNyIgZD0iTTIgNWgyMHYxNEgyem0yIDJ2LjVsOCA1IDgtNVY3em0xNiAyLjgtOCA1LTgtNVYxN2gxNnoiLz48L3N2Zz4%3D" alt="Email: me@beplyn.dev"></a>
@@ -19,7 +19,7 @@
 - 🐧 I run my own **NixOS** setup across desktop, laptop and homelab, all declared in one config
 - 🌱 Learning **C++** next
 - 🗣️ Hungarian (native), English (B2)
-- 💼 Looking for a **backend or systems internship**, any time from **summer 2027 to summer 2028**
+- 💼 Looking for a **backend or systems internship**, **any time**, preferably in **C++, Go or Kotlin**
 
 ## Skills
 
@@ -32,15 +32,27 @@
 
 ## Activity
 
-My code lives on my self-hosted [Forgejo](https://git.beplyn.dev/beplyn), so these cards come from there and refresh every 6 hours.
+These cards are made from my GitHub account and refresh every 2 hours.
 
 <p align="center">
-  <img src="https://git.beplyn.dev/beplyn/.profile/raw/branch/main/forgejo/stats/summary-dark.svg" width="400" alt="Commit stats">
-  <img src="https://git.beplyn.dev/beplyn/.profile/raw/branch/main/forgejo/stats/languages-dark.svg" width="400" alt="Most used languages">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/beplyn/beplyn/cards/summary-dark.svg">
+  <img src="https://raw.githubusercontent.com/beplyn/beplyn/cards/summary-light.svg" width="400" alt="GitHub stats">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/beplyn/beplyn/cards/languages-dark.svg">
+  <img src="https://raw.githubusercontent.com/beplyn/beplyn/cards/languages-light.svg" width="400" alt="Most used languages">
+</picture>
 </p>
 <p align="center">
-  <img src="https://git.beplyn.dev/beplyn/.profile/raw/branch/main/forgejo/stats/weekly-dark.svg" width="400" alt="Weekly rhythm">
-  <img src="https://git.beplyn.dev/beplyn/.profile/raw/branch/main/forgejo/stats/streaks-dark.svg" width="400" alt="Streaks">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/beplyn/beplyn/cards/contributions-dark.svg">
+  <img src="https://raw.githubusercontent.com/beplyn/beplyn/cards/contributions-light.svg" width="400" alt="Notable contributions">
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/beplyn/beplyn/cards/weekly-dark.svg">
+  <img src="https://raw.githubusercontent.com/beplyn/beplyn/cards/weekly-light.svg" width="400" alt="Weekly rhythm">
+</picture>
 </p>
 
 ## Projects
