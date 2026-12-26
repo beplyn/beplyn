@@ -3,13 +3,13 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open_to-Backend_%26_Systems_internships-cba6f7?style=for-the-badge&labelColor=313244" alt="Open to backend and systems internships">
-  <img src="https://img.shields.io/badge/Available-Any_time-b4befe?style=for-the-badge&labelColor=313244" alt="Available any time">
+  <a href="#skills"><img src="https://img.shields.io/badge/Open_to-Backend_%26_Systems_internships-cba6f7?style=for-the-badge&labelColor=313244" alt="Open to backend and systems internships"></a>
+  <a href="#about-me"><img src="https://img.shields.io/badge/Available-Any_time-b4befe?style=for-the-badge&labelColor=313244" alt="Available any time"></a>
 </p>
 <p align="center">
   <a href="mailto:me@beplyn.dev"><img src="https://img.shields.io/badge/me@beplyn.dev-313244?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2NiYTZmNyIgZD0iTTIgNWgyMHYxNEgyem0yIDJ2LjVsOCA1IDgtNVY3em0xNiAyLjgtOCA1LTgtNVYxN2gxNnoiLz48L3N2Zz4%3D" alt="Email: me@beplyn.dev"></a>
   <a href="https://git.beplyn.dev/beplyn"><img src="https://img.shields.io/badge/My_code_on_Forgejo-313244?style=for-the-badge&logo=forgejo&logoColor=cba6f7" alt="My code on Forgejo"></a>
-  <img src="https://img.shields.io/badge/Budapest,_Hungary-313244?style=for-the-badge&logo=googlemaps&logoColor=cba6f7" alt="Budapest, Hungary">
+  <a href="https://www.openstreetmap.org/search?query=ELTE%20Faculty%20of%20Informatics%2C%20Budapest"><img src="https://img.shields.io/badge/Budapest,_Hungary-313244?style=for-the-badge&logo=googlemaps&logoColor=cba6f7" alt="Budapest, Hungary"></a>
 </p>
 
 ## About me
