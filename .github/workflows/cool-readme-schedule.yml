@@ -1,4 +1,5 @@
 # README cards' schedule, see https://github.com/pedrocatalao/github-cool-readme
+# Runs the cards workflow every 2 hours, from the default branch.
 # Every 2 hours it runs the cards workflow, cool-readme.yml. A schedule of its own: GitHub skips
 # many scheduled runs, and this way one that's skipped doesn't touch the cards workflow.
 name: Schedule README cards

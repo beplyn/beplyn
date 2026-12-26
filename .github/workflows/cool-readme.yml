@@ -1,4 +1,5 @@
 # README cards, see https://github.com/pedrocatalao/github-cool-readme
+# Makes the cards from GitHub and publishes them on the cards branch. Run by hand from the Actions tab, or by the schedule file.
 name: Update README cards
 
 # Every 2 hours the schedule (cool-readme-schedule.yml) runs it; you can also start it by hand.
