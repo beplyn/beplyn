@@ -37,8 +37,6 @@
 
 <img src="assets/headers/activity.svg" width="560" alt="Activity">
 
-These cards are made from my GitHub account and refresh every 2 hours.
-
 <p align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/beplyn/beplyn/cards/summary-dark.svg">
