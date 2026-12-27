@@ -1,0 +1,54 @@
+# README cards, see https://github.com/pedrocatalao/github-cool-readme
+# Makes the cards from GitHub and publishes them on the cards branch. Run by hand from the Actions tab, or by the schedule file.
+name: Update README cards
+
+# Every 2 hours the schedule (cool-readme-schedule.yml) runs it; you can also start it by hand.
+on:
+  workflow_dispatch:
+  workflow_call:
+
+permissions:
+  contents: write
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pedrocatalao/github-cool-readme@v1
+        with:
+          token: ${{ secrets.CARDS_TOKEN }}
+          output: ${{ runner.temp }}/cards
+      # The tool paints every card in one colour, so each one is repainted here: a Catppuccin
+      # colour per card, Mocha on the dark cards and Latte on the light ones.
+      - name: Catppuccin colour per card
+        run: |
+          paint() { # card, dark accent, light accent
+            cd "$RUNNER_TEMP/cards" || return 0
+            [ -f "$1-dark.svg" ] && sed -i "s/#c77dff/$2/g; s/#f3e6ff/#cdd6f4/g" "$1-dark.svg"
+            [ -f "$1-light.svg" ] && sed -i "s/#8250df/$3/g; s/#4c2889/#4c4f69/g" "$1-light.svg"
+            cd - >/dev/null
+          }
+          paint summary '#89b4fa' '#1e66f5'
+          paint languages '#a6e3a1' '#40a02b'
+          paint contributions '#fab387' '#fe640b'
+          paint weekly '#f5c2e7' '#ea76cb'
+      # The cards live on their own branch, as a single commit replaced on each change, so they
+      # don't add to the history of your main branch.
+      - name: Publish the cards on the cards branch
+        run: |
+          # With "cards: []" in cool-readme.yml the cards are off, and there's nothing to publish.
+          if ! ls "$RUNNER_TEMP"/cards/*.svg >/dev/null 2>&1; then echo "No cards: they're off"; exit 0; fi
+          git fetch --quiet --depth 1 origin cards:refs/remotes/origin/cards 2>/dev/null || true # not there on the first run
+          git switch --quiet --orphan cards
+          cp "$RUNNER_TEMP"/cards/*.svg .
+          git add -- *.svg
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit --quiet -m 'Update README cards'
+          if git rev-parse --quiet --verify origin/cards >/dev/null && git diff --quiet origin/cards HEAD; then
+            echo "No changes"
+            exit 0
+          fi
+          git push --force origin cards
