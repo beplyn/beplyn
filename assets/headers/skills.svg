@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="40" viewBox="0 0 560 40" role="img" aria-label="skills/">
+  <rect x="0.5" y="0.5" width="559" height="39" rx="8" fill="#181825" stroke="#313244"/>
+  <rect x="0" y="0" width="5" height="40" rx="2" fill="#89b4fa"/>
+  <text x="22" y="25" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" xml:space="preserve"><tspan font-weight="700" fill="#89b4fa">$ ls</tspan><tspan fill="#cdd6f4"> skills/</tspan></text>
+</svg>

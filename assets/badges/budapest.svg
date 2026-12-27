@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="259" height="28" viewBox="0 0 259 28" role="img" aria-label="Budapest, Hungary">
+  <rect width="93" height="28" fill="#313244"/>
+  <rect x="93" width="166" height="28" fill="#94e2d5"/>
+  <g font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">
+    <text x="46.5" y="18" text-anchor="middle" fill="#cdd6f4">BASED IN</text>
+    <text x="176.0" y="18" text-anchor="middle" fill="#1e1e2e">BUDAPEST, HUNGARY</text>
+  </g>
+</svg>

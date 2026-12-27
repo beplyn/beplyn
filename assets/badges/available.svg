@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="194" height="28" viewBox="0 0 194 28" role="img" aria-label="Available any time">
+  <rect width="101" height="28" fill="#313244"/>
+  <rect x="101" width="93" height="28" fill="#b4befe"/>
+  <g font-family="DejaVu Sans, Verdana, Geneva, sans-serif" font-size="11" font-weight="700" letter-spacing="1.2">
+    <text x="50.5" y="18" text-anchor="middle" fill="#cdd6f4">AVAILABLE</text>
+    <text x="147.5" y="18" text-anchor="middle" fill="#1e1e2e">ANY TIME</text>
+  </g>
+</svg>
