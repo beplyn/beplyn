@@ -16,10 +16,18 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - uses: pedrocatalao/github-cool-readme@v1
+      # The cards are made by the copy of the tool in tools/cool-readme, so it can leave out the commits
+      # that carry a Claude co-author trailer from the languages card.
+      - uses: actions/setup-node@v4
         with:
-          token: ${{ secrets.CARDS_TOKEN }}
-          output: ${{ runner.temp }}/cards
+          node-version: 24
+      - name: Install the tool
+        working-directory: tools/cool-readme
+        run: npm ci --omit=dev --no-audit --no-fund
+      - name: Make the cards
+        env:
+          GITHUB_TOKEN: ${{ secrets.CARDS_TOKEN }}
+        run: node tools/cool-readme/src/cli.ts --config cool-readme.yml --out "$RUNNER_TEMP/cards"
       # The tool paints every card in one colour, so each one is repainted here: a Catppuccin
       # colour per card, Mocha on the dark cards and Latte on the light ones.
       - name: Catppuccin colour per card
