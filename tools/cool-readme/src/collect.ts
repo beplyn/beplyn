@@ -388,8 +388,15 @@ export async function collect(client: Client, config: Config, log: (msg: string)
     }
     if (count) claudeCommits[key] = count;
   });
+  // The numbers behind the languages card, per repo, so the run log can be checked by hand.
+  const commitTotals: Record<string, number> = {};
+  for (const w of allTime) for (const [key, c] of Object.entries(w.byRepo)) commitTotals[key] = (commitTotals[key] ?? 0) + c.commits;
   const trailerTotal = Object.values(claudeCommits).reduce((s, n) => s + n, 0);
-  if (trailerTotal) log(`${trailerTotal} commit(s) with a Claude co-author trailer are left out of the languages card`);
+  log(`Languages card: ${trailerTotal} commit(s) with a Claude co-author trailer left out, of ${Object.values(commitTotals).reduce((s, n) => s + n, 0)} counted`);
+  for (const key of Object.keys(commitTotals).sort()) {
+    if (!commitTotals[key]) continue;
+    log(`  ${repos[key]?.nameWithOwner ?? key}: ${commitTotals[key]} commit(s), ${claudeCommits[key] ?? 0} with the trailer`);
+  }
 
   for (const w of client.warnings) log(`warning: ${w}`);
 
